@@ -1,0 +1,1 @@
+The Design patterns used in the implementation od this project are:
