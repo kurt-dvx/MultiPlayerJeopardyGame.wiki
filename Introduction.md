@@ -1,6 +1,6 @@
 # Team:
 Vijay Bridgelalsingh,
-Kurt 
+Kurt Ranny
 
 
 
