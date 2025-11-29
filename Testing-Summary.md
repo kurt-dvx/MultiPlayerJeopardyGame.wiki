@@ -2,7 +2,7 @@ Our comprehensive test suite validates all aspects of the Jeopardy game applicat
 
 # Test Categories & Results
 
-# 1. File Parser Tests ✅ PASSED
+## 1. File Parser Tests ✅ PASSED
 
 ### CSV Parser Tests:
 
