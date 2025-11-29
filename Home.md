@@ -1,7 +1,6 @@
 Welcome to the our Multiplayer Jeopardy Game - a console-based application that brings the classic trivia game experience to your terminal! 
 
 **About the project:**
-
 This project is built with Java, implementing design patterns for extensibility and maintainability. It features 1-4 player support, flexible question loading, and comprehensive game analytics.
 
 **Key features of the game:**
