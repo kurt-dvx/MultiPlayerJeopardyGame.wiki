@@ -124,4 +124,4 @@ After gameplay, check the project root for:
 * game_report.pdf - PDF version of the report
 * event_log.csv - Process mining event log
 
-The system automatically creates these files during normal game execution.# Setting up the environment
+The system automatically creates these files during normal game execution.
