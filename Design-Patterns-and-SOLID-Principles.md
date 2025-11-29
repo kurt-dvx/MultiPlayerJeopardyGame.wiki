@@ -1,4 +1,4 @@
-# Design Patterns Implemented:
+# **Design Patterns Implemented:**
 
 ## Observer Pattern
 The Observer pattern was essential for our Jeopardy game because we needed comprehensive game tracking for reporting and analytics. Every player action, selecting categories, answering questions, score changes needed to be logged for both the event log CSV and game reports. This made the observer pattern an obvious choice to implement as it did just that. The **GameNotifier** and **GameObserver** interface implement the Observer pattern for game event notification. The **EventLogService** acts as a concrete observer that logs all game activities. This pattern follows the **Single Responsibility Principle** by separating event logging concerns from core game logic. The **Dependency Inversion Principle** is enforced as both notifier and observers depend on the **GameEvent** abstraction rather than concrete implementations.
@@ -15,7 +15,7 @@ The Strategy pattern directly addressed our file format diversity needs. For inp
 ## Facade Pattern 
 Initially one massive UI class was implemented that handled everything - player setup, gameplay interactions, and results display. This became unmanageable as the game grew. The Facade pattern allows for breaking the UI into specialized components: PlayerSetupUI for player creation, GameplayUI for in game interactions, and ResultsUI for score display. The **ConsoleUI** class serves as a Facade that simplifies interactions with the UI subsystem. It coordinates between the specialized UI components (PlayerSetupUI, GameplayUI, ResultsUI) while implementing the **GameUI** interface. This pattern provides a unified, simplified interface for the UI, which adheres to the **Interface Segregation Principle** and makes the program much more maintainable.
 
-## **SOLID Principles Enforcement**
+# **SOLID Principles Enforcement**
 
 ## Single Responsibility Principle
 Each class has a clearly defined, single responsibility: **GameService** handles game logic, **EventLogService** manages event logging, **QuestionParser** implementations handle specific format parsing, and UI components are segregated by functional areas (setup, gameplay, results).
@@ -26,10 +26,10 @@ The system is open for extension but closed for modification. New parser formats
 ## Liskov Substitution Principle
 All implementations can substitute their base types seamlessly. **CSVQuestionParser**, **JSONQuestionParser**, and **XMLQuestionParser** can all be used interchangeably as **QuestionParser** implementations, and both report generators satisfy the **ReportGenerator** contract.
 
-### **Interface Segregation Principle**
+## **Interface Segregation Principle**
 The interfaces are focused - GameUI contains only related UI methods, QuestionParser only has parsing methods and **ReportGenerator** handles only reporting functionality. This keeps things simple and prevents classes from having methods they don't need.
 
-Dependency Inversion Principle
+## Dependency Inversion Principle
 High-level modules depend on abstractions rather than concrete implementations. **Main** depends on **QuestionParser** interface, **GameService** depends on **GameNotifier** abstraction, and the factory returns interface types. The **GameConfig** centralizes configuration, reducing scattered dependencies.
 
 ## Other Architectural Components
