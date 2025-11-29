@@ -79,10 +79,10 @@ Key Results: All parsers successfully handle valid files and gracefully manage e
 
 ### Report Generation:
 
-· ✅ Text report creation with proper formatting
-· ✅ Player information inclusion
-· ✅ Gameplay summary generation
-· ✅ Score reporting accuracy
+* ✅ Text report creation with proper formatting
+* ✅ Player information inclusion
+* ✅ Gameplay summary generation
+* ✅ Score reporting accuracy
 
 ### Event Logging System:
 * ✅ Event logging functionality
