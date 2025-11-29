@@ -32,6 +32,6 @@ The interfaces are focused - GameUI contains only related UI methods, QuestionPa
 Dependency Inversion Principle
 High-level modules depend on abstractions rather than concrete implementations. **Main** depends on **QuestionParser** interface, **GameService** depends on **GameNotifier** abstraction, and the factory returns interface types. The **GameConfig** centralizes configuration, reducing scattered dependencies.
 
-Other Architectural Components
+## Other Architectural Components
 
 The **GameSession** model serves as the central game manager, composing **Player **and **Question **objects while managing game state. The **GameEvent** model supports comprehensive activity tracking through the observer system. **GameConfig **centralizes configuration settings and validation logic, keeping all game rules and file paths organized in one place. The clear separation between domain models (Player, Question, GameSession), services (GameService, EventLogService), and infrastructure components (parsers, factories, observers) was designed to have a well-organized architecture that supports maintainability and testability.
