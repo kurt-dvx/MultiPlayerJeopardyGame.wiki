@@ -1,6 +1,6 @@
 # Prerequisites
-Java JDK 8 or higher
-Maven 3.6+ for dependency management
+* Java JDK 8 or higher
+* Maven 3.6+ for dependency management
 
 # Environment Setup
 
