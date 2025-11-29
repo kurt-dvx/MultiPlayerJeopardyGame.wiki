@@ -32,10 +32,10 @@ mvn exec:java -Dexec.mainClass="com.comp3607.Main"
 
 ## Running the tests
 ## Option 1:With extension pack for Java installed (Recommended)
-Navigate to test folder (jeapordygame/src/test) to run all test
-Right click and click run tests
-For individual test, navigate to test file eg src/test/java/com/comp3607/unit/model/PlayerTest.java
-Right click and click run test
+* Navigate to test folder (jeapordygame/src/test) to run all test
+* Right click and click run tests
+* For individual test, navigate to test file eg src/test/java/com/comp3607/unit/model/PlayerTest.java
+* Right click and click run test
 
 ## Option 2: Using Maven from Terminal
 
@@ -92,7 +92,7 @@ Note: The XML parser is configured as the default option. The game will automati
 
 # Running the Game
 
-In Codespaces or VS Code (Easiest):
+## In Codespaces or VS Code (Easiest):
 
 1. Navigate to src/main/java/com/comp3607/Main.java
 2. Click the Run button
