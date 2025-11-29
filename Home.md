@@ -8,7 +8,7 @@ Players take turns selecting categories and question values, submitting answers,
 ### **Key features of the game:**
 * **Multi-player Support:** 1-4 players competing in turn-based gameplay
 * **Flexible Question Loading:** Support for CSV, JSON, and XML file formats
-* ** Complete Game Logic:** Scoring rules, answer validation, player switching and dynamic scoring.
+* **Complete Game Logic:** Scoring rules, answer validation, player switching and dynamic scoring.
 * **Automatic Event Logging:** Process Mining event log recording all player actions
 * **Game Report:** Generate game summaries in txt and PDF formats
 
